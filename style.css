@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Nunito', sans-serif;
+}
+
+:root {
+  --bg-main: #faf5ff;
+  --card-bg: #ffffff;
+  --text-main: #02012c;
+  --border: #e9d5ff;
+  --primary:#02012c;   
+  --secondary: #02012c; 
+}
+
+body {
+  background: linear-gradient(135deg, #0a0139, #010b28);
+  min-height: 100vh;
+  background-image: url('img/bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  max-width: 520px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 25px rgba(98, 105, 241, 0.15);
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+input,
+textarea {
+  border-radius: 12px !important;
+  border: 1px solid var(--border);
+  padding: 12px 14px !important;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(78, 90, 252, 0.25);
+}
+
+/* Buttons */
+button {
+  border-radius: 12px !important;
+  padding: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: var(--secondary);
+  border: none;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #30446b; /* dark purple on hover */
+}
+
+.btn-success {
+  background: var(--primary);
+  border: none;
+  color: #ffffff;
+}
+
+.btn-success:hover {
+  background: #01273a;
+}
+
+.btn-info {
+  background: #034d5d;
+  color: #f9fbfd;
+  border: none;
+}
+
+.btn-info:hover {
+  background: #08558b;
+  color: #fff;
+}
+
+.btn-danger {
+  background: #064185;
+  border: none;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #097182;
+}
+
+.btn-back {
+  background: #f5f3ff;
+  color: #06166c;
+  border: 1px solid var(--border);
+}
+
+.btn-back:hover {
+  background: #7492ea;
+}
+
+/* Password Eye */
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 45px !important;
+}
+
+.password-box .eye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #7c3aed;
+  transition: 0.3s;
+}
+
+.password-box .eye:hover {
+  color: #5b21b6;
+}
